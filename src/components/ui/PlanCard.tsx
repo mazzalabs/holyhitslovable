@@ -1,6 +1,6 @@
 import { Play, FileText } from 'lucide-react'
 import { whatsappUrl, parseMarkdownLink } from '@/lib/utils'
-import { brand } from '@/config/brand'
+import { getWhatsappNumber } from '@/lib/offering'
 import type { ShowPlan } from '@/config/site-content'
 
 interface PlanCardProps {
@@ -16,7 +16,7 @@ interface PlanCardProps {
  *   - negative top margin on desktop to appear taller
  */
 export function PlanCard({ plan }: PlanCardProps) {
-  const waUrl = whatsappUrl(brand.whatsapp, plan.whatsappMessage)
+  const waUrl = whatsappUrl(getWhatsappNumber(), plan.whatsappMessage)
 
   return (
     <article

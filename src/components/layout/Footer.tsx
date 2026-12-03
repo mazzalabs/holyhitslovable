@@ -2,6 +2,7 @@ import { Instagram, Youtube, MessageCircle } from 'lucide-react'
 import { brand } from '@/config/brand'
 import { footerContent } from '@/config/site-content'
 import { copyrightYear, whatsappUrl } from '@/lib/utils'
+import { getWhatsappNumber } from '@/lib/offering'
 
 /**
  * Page footer with social media icon buttons and copyright.
@@ -43,7 +44,7 @@ export function Footer() {
         </a>
 
         <a
-          href={whatsappUrl(brand.whatsapp, 'Olá, gostaria de saber mais sobre os shows!')}
+          href={whatsappUrl(getWhatsappNumber(), 'Olá, gostaria de saber mais sobre os shows!')}
           target="_blank"
           rel="noopener noreferrer"
           aria-label="WhatsApp de Holy Hits"

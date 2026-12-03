@@ -1,0 +1,31 @@
+{
+  "default": {
+    "A": {
+      "price": "R$ 1.800,00",
+      "priceNote": "Valor válido para eventos realizados em um raio de até 60 km."
+    },
+    "B": {
+      "price": "R$ 900,00",
+      "priceNote": ""
+    },
+    "C": {
+      "price": "R$ 6.400,00",
+      "priceNote": "Valor válido para eventos realizados em um raio de até 300 km."
+    }
+  },
+  "mp": {
+    "whatsappNumber" : "5519981694425",
+    "A": {
+      "price": "Entre em Contato",
+      "priceNote": "Valor válido para eventos realizados em um raio de até 60 km."
+    },
+    "B": {
+      "price": "Entre em Contato",
+      "priceNote": ""
+    },
+    "C": {
+      "price": "Entre em Contato",
+      "priceNote": "Valor válido para eventos realizados em um raio de até 300 km."
+    }
+  }
+}
